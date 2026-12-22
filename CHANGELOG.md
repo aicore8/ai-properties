@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.7](https://github.com/aicore8/ai-properties/compare/v0.1.6...v0.1.7) (2026-12-22)
+
+
+### Documentation
+
+* menus, prompts and progress come from ai-lib ([8db046e](https://github.com/aicore8/ai-properties/commit/8db046e294fd4be2f13c1924e39a53fba2b927a5))
+* **rules:** match the note to the current code ([40cfad7](https://github.com/aicore8/ai-properties/commit/40cfad74022fb7b30a804aa87bad1fec7af8eaba))
+
 ## [0.1.6](https://github.com/aicore8/ai-properties/compare/v0.1.5...v0.1.6) (2026-11-18)
 
 
