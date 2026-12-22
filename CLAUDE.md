@@ -12,7 +12,7 @@ Houses and apartments bought at their door: a private copy of the interior per p
 - Door points: one point per property with a label function (buy / enter / locked), kept by lib `RecordObjects`; an ownership or access change re-adds only that property's point (`rebuild(id)`: its blip changes), a panel edit only the edited record, a settings edit (blip looks) and the access snapshot all of them (`rebuildAll`).
 - Blip looks of own properties and properties for sale are panel settings (`ownedBlip`, `saleBlip`); `settings` is `sync: "all"` for that (nothing secret in it).
 - Only the owner (inside the property) manages keys and sells; key holders enter and open the stash `property_<id>_<owner charId>` (per owner: after a sale the next buyer starts with an empty stash). Key changes wait while a sale is being written. A key goes to the nearest player inside the same property (`nearestPlayerTo`).
-- Exception to "no character data in own tables": `owner_name` and the key holders' `name` are kept so the owner's key list shows offline holders without asking ai-core per row (ai-core has no offline name lookup by char id). They may go stale after a rename.
+- Exception to "no character data in own tables": `owner_name` and the key holders' `name` are kept so the owner's key list shows offline holders without a lookup in ai-core per row (lib `characters.get(charId)` would be one read each). They may go stale after a rename.
 
 ## Contracts
 
